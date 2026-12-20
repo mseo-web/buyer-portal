@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg-page: #0B101B;
+  --bg-surface: #121927;
+  --bg-elevated: #1A2334;
+  --bg-subtle: #151E2E;
+  --border-subtle: #253147;
+  --border-strong: #344460;
+  --text-primary: #F3F6FC;
+  --text-secondary: #9AA8C1;
+  --text-muted: #6E7D99;
+  --accent-primary: #4F7BFF;
+  --accent-primary-hover: #3B67EB;
+  --accent-soft: rgba(79, 123, 255, 0.14);
+
+  --status-success-bg: rgba(16, 185, 129, 0.14);
+  --status-success-border: rgba(16, 185, 129, 0.35);
+  --status-success-text: #34D399;
+
+  --status-warning-bg: rgba(245, 158, 11, 0.14);
+  --status-warning-border: rgba(245, 158, 11, 0.35);
+  --status-warning-text: #FBBF24;
+
+  --status-info-bg: rgba(56, 189, 248, 0.14);
+  --status-info-border: rgba(56, 189, 248, 0.35);
+  --status-info-text: #38BDF8;
+
+  --status-neutral-bg: rgba(148, 163, 184, 0.12);
+  --status-neutral-border: rgba(148, 163, 184, 0.3);
+  --status-neutral-text: #CBD5E1;
+
+  --shadow-card: 0 10px 30px -12px rgba(2, 6, 23, 0.55);
+}
+
+html.light {
+  --bg-page: #F3EFE6;
+  --bg-surface: #FAF7F0;
+  --bg-elevated: #EFE9DC;
+  --bg-subtle: #F5F0E4;
+  --border-subtle: #E0D9CA;
+  --border-strong: #C9BFAE;
+  --text-primary: #23201B;
+  --text-secondary: #665F54;
+  --text-muted: #847B6E;
+  --accent-primary: #2F5BE3;
+  --accent-primary-hover: #2449BA;
+  --accent-soft: rgba(47, 91, 227, 0.1);
+
+  --status-success-bg: rgba(16, 185, 129, 0.12);
+  --status-success-border: rgba(5, 150, 105, 0.32);
+  --status-success-text: #047857;
+
+  --status-warning-bg: rgba(217, 119, 6, 0.12);
+  --status-warning-border: rgba(217, 119, 6, 0.32);
+  --status-warning-text: #B45309;
+
+  --status-info-bg: rgba(2, 132, 199, 0.11);
+  --status-info-border: rgba(2, 132, 199, 0.3);
+  --status-info-text: #0369A1;
+
+  --status-neutral-bg: rgba(102, 95, 84, 0.1);
+  --status-neutral-border: rgba(102, 95, 84, 0.28);
+  --status-neutral-text: #4B453D;
+
+  --shadow-card: 0 8px 24px -12px rgba(35, 32, 27, 0.14);
+}
+
+@import './template.css';
